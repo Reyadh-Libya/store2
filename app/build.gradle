@@ -2,7 +2,7 @@ plugins{id 'com.android.application'}
 android{
  namespace 'com.store.daftar'
  compileSdk 34
- defaultConfig{applicationId 'com.store.daftar'; minSdk 29; targetSdk 34; versionCode 7; versionName '0.7'}
+ defaultConfig{applicationId 'com.store.daftar'; minSdk 29; targetSdk 34; versionCode 12; versionName '1.2'}
  signingConfigs{debug{storeFile file('test.keystore');storePassword 'android';keyAlias 'test';keyPassword 'android'}}
 }
 dependencies{
